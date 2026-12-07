@@ -1,0 +1,11 @@
+file_format: "1"
+id: vase36
+name: vase36
+type: shield
+url: https://github.com/Carcinisation0/zmk-config-hope56
+requires: [seeed_xiao]
+features:
+  - keys
+siblings:
+  - vase36_left
+  - vase36_right
