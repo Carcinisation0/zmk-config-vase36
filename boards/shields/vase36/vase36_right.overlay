@@ -1,0 +1,16 @@
+#include "vase36.dtsi"
+
+&default_transform {
+    col-offset = <5>;
+};
+
+// lewo -> prawo
+&kscan0 {
+    col-gpios
+        = <&xiao_d 4 GPIO_ACTIVE_HIGH> // D4 - kol. 5 (kciuk wewn.)
+        , <&xiao_d 5 GPIO_ACTIVE_HIGH> // D5 - kol. 6 (kciuk środk.)
+        , <&xiao_d 6 GPIO_ACTIVE_HIGH> // D6 - kol. 7 (kciuk zewn.)
+        , <&xiao_d 3 GPIO_ACTIVE_HIGH> // D3 - kol. 8
+        , <&xiao_d 2 GPIO_ACTIVE_HIGH> // D2 - kol. 9 (zewnętrzna)
+        ;
+};
