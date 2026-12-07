@@ -1,4 +1,4 @@
-#include "keypos_vase36.h"
+#include "keypos_36_keys.h"
 #include "zmk-nodefree-config/helper.h"
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
