@@ -1,0 +1,12 @@
+#include "vase36.dtsi"
+
+// lewo -> prawo
+&kscan0 {
+    col-gpios
+        = <&xiao_d 2 GPIO_ACTIVE_HIGH> // D2 - kol. 0 (zewnętrzna)
+        , <&xiao_d 3 GPIO_ACTIVE_HIGH> // D3 - kol. 1
+        , <&xiao_d 4 GPIO_ACTIVE_HIGH> // D4 - kol. 2 (kciuk zewn.)
+        , <&xiao_d 5 GPIO_ACTIVE_HIGH> // D5 - kol. 3 (kciuk środk.)
+        , <&xiao_d 6 GPIO_ACTIVE_HIGH> // D6 - kol. 4 (kciuk wewn.)
+        ;
+};
