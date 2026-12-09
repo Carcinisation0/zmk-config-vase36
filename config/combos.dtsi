@@ -20,11 +20,12 @@ ZMK_COMBO(paste,        &kp LC(V),          LB2 LB1,        NAV, COMBO_TERM_SLOW
 ZMK_COMBO(find,         &kp LC(F),          LT3 LT2,        NAV, COMBO_TERM_SLOW)
 ZMK_COMBO(undo,         &kp LC(Z),          LM1 LM0,        NAV, COMBO_TERM_SLOW)
 ZMK_COMBO(redo,         &kp LC(Y),          LM2 LM1,        NAV, COMBO_TERM_SLOW)
-ZMK_COMBO(cut,          &kp LC(X),          LM4 LM3,        NAV, COMBO_TERM_SLOW)
 ZMK_COMBO(select_all,   &kp LC(A),          LM3 LM2 LM1,    NAV, COMBO_TERM_SLOW)
 ZMK_COMBO(snip,         &kp LG(LS(S)),      LB3 LB2 LB1,    NAV, COMBO_TERM_SLOW)
 ZMK_COMBO(delword,      &del_word,          LT1 LT0,        NAV, COMBO_TERM_SLOW)
 ZMK_COMBO(wrap_p,       &wrap_paren,        LB1 LB0,        NAV, COMBO_TERM_SLOW)
+ZMK_COMBO(togame,       &to GAME,           LT4 LT3,        NAV, COMBO_TERM_SLOW)
+ZMK_COMBO(tobase,       &to BASE,           LM4 LM3,        NAV, COMBO_TERM_SLOW)
 
 // ——— NUM ———
 ZMK_COMBO(dot,          &kp DOT,            LT2 LT1,        NUM, COMBO_TERM_SLOW)
@@ -34,8 +35,8 @@ ZMK_COMBO(equal,        &kp EQUAL,          LM3 LM2 LM1,    NUM, COMBO_TERM_SLOW
 // ——— BASE ———
 ZMK_COMBO(sqt,          &kp SQT,            RT1 RT2,        BASE, COMBO_TERM_FAST)
 ZMK_COMBO(dqt,          &kp DQT,            RT2 RT3,        BASE, COMBO_TERM_FAST)
-ZMK_COMBO(reset_l,      &bootloader,         LT1 LT0,        BASE, COMBO_TERM_FAST)
-ZMK_COMBO(reset_r,      &bootloader,         RT0 RT1,        BASE, COMBO_TERM_FAST)
+ZMK_COMBO(reset_l,      &bootloader,        LT1 LT0,        BASE, COMBO_TERM_FAST)
+ZMK_COMBO(reset_r,      &bootloader,        RT0 RT1,        BASE, COMBO_TERM_FAST)
 
 // ——— FUN ———
 ZMK_COMBO(select_w_left,  &kp LC(LS(LEFT)),  LT3 LT2,        FUN, COMBO_TERM_SLOW)
